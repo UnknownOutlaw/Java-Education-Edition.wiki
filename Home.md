@@ -1,8 +1,15 @@
 # Education Edition
 
-**Education Edition** is a Fabric mod that brings the chemistry and classroom features of Minecraft Education to Java Edition. It stays as close to the original as possible, from the lab tables down to the order of the creative menu.
+**Education Edition** is a mod for Fabric, NeoForge and Forge that brings the chemistry and classroom features of Minecraft Education to Java Edition. It stays as close to the original as possible.
 
-This page covers mod version **2.2.0** for **Minecraft 26.1.2**, **Minecraft 26.3** and **Minecraft 1.21.1**.
+This page covers mod version **2.2.1** for **Minecraft 26.1.2**, **Minecraft 26.3** and **Minecraft 1.21.1**, on **Fabric**, **NeoForge** and **Forge**.
+
+### What's new in 2.2.1
+
+- **NeoForge and Forge:** the mod now runs on NeoForge and Forge as well as Fabric, on all three Minecraft versions. It's the same mod on every loader.
+- **One jar per version:** JEI support is built into every jar and only switches on when JEI is installed. See [Which jar to download](#which-jar-to-download).
+- **The Agent Spawn Egg** puts the Agent down facing away from you.
+- **Mod list:** the mod's description shows which Minecraft versions and loaders it runs on, and which one the installed jar is for.
 
 ### What's new in 2.2.0
 
@@ -52,37 +59,36 @@ This page covers mod version **2.2.0** for **Minecraft 26.1.2**, **Minecraft 26.
 
 ### Requirements
 
-| | Minecraft 26.1.2 / 26.3 | Minecraft 1.21.1 |
-| --- | --- | --- |
-| Mod loader | [Fabric Loader](https://fabricmc.net/use/) 0.19.3 or newer | [Fabric Loader](https://fabricmc.net/use/) 0.16.0 or newer |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | Required, any version for your Minecraft version | Required, any version for 1.21.1 |
-| Java | The version Minecraft 26 runs on (Java 25) | Java 21 |
-| [JEI](https://modrinth.com/mod/jei) | Optional | Optional (a recent JEI 19 version) |
-| Internet connection | Only for Code Builder | Only for Code Builder |
+| | Minecraft 26.1.2 | Minecraft 26.3 | Minecraft 1.21.1 |
+| --- | --- | --- | --- |
+| [Fabric](https://fabricmc.net/use/) | Fabric Loader 0.19.3 or newer, and [Fabric API](https://modrinth.com/mod/fabric-api) | Fabric Loader 0.19.3 or newer, and Fabric API | Fabric Loader 0.16.0 or newer, and Fabric API |
+| [NeoForge](https://neoforged.net/) | 26.1.2 or newer | 26.3 or newer | 21.1 or newer |
+| [Forge](https://files.minecraftforge.net/) | 64 or newer | 66 or newer | 52 or newer |
+| Java | Java 25 | Java 25 | Java 21 |
+| [JEI](https://modrinth.com/mod/jei) | Optional | Optional | Optional (a recent JEI 19 version) |
+| Internet connection | Only for Code Builder | Only for Code Builder | Only for Code Builder |
+
+You need one of the three loaders, not all of them.
 
 ### Which jar to download
 
-Each release has six jars: two for each Minecraft version. Pick the one that matches your Minecraft version, and whether you use JEI.
+Each release has nine jars: one for each Minecraft version and loader. Pick the one that matches your Minecraft version and loader.
 
-| Jar | Minecraft | JEI support |
-| --- | --- | --- |
-| `education-edition-<version>+26.1.2.jar` | 26.1.2 | No |
-| `education-edition-<version>+26.1.2-jei.jar` | 26.1.2 | Yes |
-| `education-edition-<version>+26.3.jar` | 26.3 | No |
-| `education-edition-<version>+26.3-jei.jar` | 26.3 | Yes |
-| `education-edition-<version>+1.21.1.jar` | 1.21.1 | No |
-| `education-edition-<version>+1.21.1-jei.jar` | 1.21.1 | Yes |
+| Minecraft | Fabric | NeoForge | Forge |
+| --- | --- | --- | --- |
+| 26.1.2 | `education-edition-<version>+26.1.2-fabric.jar` | `education-edition-<version>+26.1.2-neoforge.jar` | `education-edition-<version>+26.1.2-forge.jar` |
+| 26.3 | `education-edition-<version>+26.3-fabric.jar` | `education-edition-<version>+26.3-neoforge.jar` | `education-edition-<version>+26.3-forge.jar` |
+| 1.21.1 | `education-edition-<version>+1.21.1-fabric.jar` | `education-edition-<version>+1.21.1-neoforge.jar` | `education-edition-<version>+1.21.1-forge.jar` |
 
-The `-jei` jars are the same mod plus a JEI plugin. They don't need JEI installed to run, but they're only worth using if you have it.
+Every jar has JEI support built in. It switches on when JEI is installed, and without JEI the mod works just the same. (Before 2.2.1, JEI support was in separate `-jei` jars.)
 
 ### Installing
 
-1. Install Fabric Loader for your Minecraft version.
-2. Put Fabric API in your `mods` folder.
-3. Put one Education Edition jar in your `mods` folder. Don't install more than one.
-4. Start the game and create a world with Education Edition turned on (see below).
+1. Install your loader for your Minecraft version: Fabric Loader (and put Fabric API in your `mods` folder), NeoForge or Forge.
+2. Put one Education Edition jar, the one for your Minecraft version and loader, in your `mods` folder. Don't install more than one.
+3. Start the game and create a world with Education Edition turned on (see below).
 
-On a server, the mod goes on the server and on every player's game.
+On a server, the mod goes on the server and on every player's game, with the same loader.
 
 ### Turning Education Edition on
 
@@ -353,7 +359,7 @@ The **Agent** is a small robot that does what you tell it, one block at a time, 
 
 | How | Where it appears |
 | --- | --- |
-| **Agent Spawn Egg** (Education tab of the creative inventory) | Where you use the egg, turned to face you |
+| **Agent Spawn Egg** (Education tab of the creative inventory) | Where you use the egg, facing away from you |
 | `/agent create` | Where you stand, facing the way you're looking |
 | Code Builder | Where you stand, when a program that uses the Agent starts |
 
@@ -509,14 +515,14 @@ The **H** key (**Show/Hide Control Tips**) and the **C** key (**Code Builder**) 
 
 ## JEI
 
-With a `-jei` jar and [JEI](https://modrinth.com/mod/jei) installed, JEI shows:
+With [JEI](https://modrinth.com/mod/jei) installed, JEI shows:
 
 - Element Constructor, Compound Creator, Lab Table and Material Reducer recipes, each in its own category.
 - The medicines in JEI's brewing tab.
 - An information page for the Agent Spawn Egg.
 - Recipe books are kept clear of JEI's item list.
 
-The mod doesn't need JEI to play. On 1.21.1, use a recent JEI 19 version.
+The mod doesn't need JEI to play. On 1.21.1, use a recent JEI 19 version. JEI support works the same on Fabric, NeoForge and Forge.
 
 ---
 
@@ -550,12 +556,12 @@ Use `/agent tp` to bring it back to you, even from another dimension. If it was 
 It's in the Key Binds menu. See [Control tips](#control-tips).
 
 **Which jar is the right one?**
-The one ending in your Minecraft version: `+26.1.2`, `+26.3` or `+1.21.1`. Add `-jei` if you use JEI. See [Which jar to download](#which-jar-to-download).
+The one ending in your Minecraft version and loader, such as `+26.1.2-fabric`, `+26.3-neoforge` or `+1.21.1-forge`. JEI support is in all of them. See [Which jar to download](#which-jar-to-download).
 
 ---
 
 ## Reporting bugs
 
-Found a bug, or something that doesn't match Education Edition? Open an issue on the repository's **Issues** tab, with your mod version, Minecraft version and the other mods you have installed.
+Found a bug, or something that doesn't match Education Edition? Open an issue on the repository's **Issues** tab, with your mod version, Minecraft version, loader and the other mods you have installed.
 
 *This is a fan port, not affiliated with Mojang or Microsoft. Code Builder opens Microsoft's MakeCode for Minecraft website, which isn't part of the mod.*
