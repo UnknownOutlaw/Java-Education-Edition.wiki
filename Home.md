@@ -4,7 +4,7 @@
  
 This page covers mod version **2.2.3** for **Minecraft 26.1.2**, **Minecraft 26.3**, **Minecraft 1.21.1**, and **Minecraft 1.20.1** on **Fabric**, **NeoForge** and **Forge**, and for **Minecraft 1.12.2** on **Forge**.
 
-### What's new in 2.2.2
+### What's new in 2.2.3
 
 - **Minecraft 1.20.1:** A port to Minecraft 1.20.1 on Fabric and Forge.
 - The Chemistry Guide is now the Education Edition guide book.
