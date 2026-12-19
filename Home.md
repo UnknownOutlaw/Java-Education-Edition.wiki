@@ -3,6 +3,12 @@
 **Education Edition** is a mod for Fabric, NeoForge and Forge that brings the chemistry and classroom features of Minecraft Education to Java Edition. It stays as close to the original as possible.
  
 This page covers mod version **2.2.2** for **Minecraft 26.1.2**, **Minecraft 26.3** and **Minecraft 1.21.1**, on **Fabric**, **NeoForge** and **Forge**, and for **Minecraft 1.12.2** on **Forge**.
+
+### What's new in 2.2.2
+
+- **Minecraft 1.20.1:** A port to Minecraft 1.20.1 on Fabric and Forge.
+- The Chemistry Guide is now the Education Edition guide book.
+-No more eating sound or crumbs when you shake a glow stick or light a sparkler on 1.21.1 and 1.12.2. They only make their own sounds now, like on 26.1.2 and 26.3.
  
 ### What's new in 2.2.2
  
